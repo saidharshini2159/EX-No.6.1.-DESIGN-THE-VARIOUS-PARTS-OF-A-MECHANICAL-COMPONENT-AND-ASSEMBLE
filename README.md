@@ -115,7 +115,8 @@ STEP-12: Create 2D Drawing and Save
 <img width="938" height="556" alt="スクリーンショット 2026-12-07 175628" src="https://github.com/user-attachments/assets/b20083c0-f341-4af8-9dca-bf236af88ef7" />
 
 ## OUTPUT:
-<img width="950" height="676" alt="スクリーンショット 2026-12-07 175615" src="https://github.com/user-attachments/assets/aa72c0d2-a346-47e6-88ba-cbda2e07252a" />
+<img width="972" height="692" alt="スクリーンショット 2026-12-07 183114" src="https://github.com/user-attachments/assets/5e610b18-584e-4243-a64c-e1ed724eabb6" />
+
 
 
 ## RESULT:
